@@ -8,4 +8,6 @@
  - Propagation.Never (If any txn exist will throw IllegalTransactionStateException, run outside txn)
    - Use case ---> If annotation used at class level and we want any of method of that class to be non transaction (in other word to put some boundary)
  - Propagation.Mandatory (join existing if not throw error IllegalTransactionStateException)
+   - Use case ---> used for helper function example when transferring balance if want to record ledger we can mark record ledger function mandatory propagation.
+- Propagation.Nested ()
  # Isolation
